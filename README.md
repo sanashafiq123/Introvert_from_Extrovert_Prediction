@@ -10,7 +10,7 @@ This project examines the application of machine learning to categorize individu
 
 **Model Development** – Trained multiple classifiers (Logistic Regression, Decision Trees, Random Forest, and Ensemble methods).
 
-**Evaluation **– Compared models using accuracy, precision, recall, F1-score, and confusion matrices.
+**Evaluation** – Compared models using accuracy, precision, recall, F1-score, and confusion matrices.
 
 **Final Submission** – Generated predictions saved in final_submission.csv.
 
